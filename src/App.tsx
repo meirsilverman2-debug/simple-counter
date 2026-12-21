@@ -12,8 +12,7 @@ function App() {
     <Route path="/counter" element={<Counter/>}/>
     </Route>
     <Route path="*"/>
-  </Routes>
-    
+  </Routes> 
   </>;
 }
 
